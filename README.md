@@ -24,6 +24,16 @@ git clone https://github.com/michiiii/nuclei_reporter.git && cd nuclei_reporter
 pipx install .
 ```
 
+## Generate the JSON input
+
+Run [Nuclei](https://github.com/projectdiscovery/nuclei) with `-json-export` to produce the JSON file this tool reads:
+
+```bash
+nuclei -severity high,critical,medium -o nuclei_scan.txt -json-export output.json -u https://example.com
+```
+
+Then run `nuclei-report` (see below) to turn `output.json` into an HTML report.
+
 ## Usage
 
 ```bash
