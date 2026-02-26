@@ -1,0 +1,25 @@
+# Generated report and input data – do not commit
+*.html
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.venv/
+venv/
+env/
+
+# Build / install artifacts (pip install ., pipx install .)
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
